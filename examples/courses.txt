@@ -1,0 +1,6 @@
+Course CS101 IntroProgramming 3
+1001 Demo_Alex
+1002 Demo_Sam
+Course CS102 DataStructures 3
+1001 Demo_Alex
+1003 Demo_Jordan
